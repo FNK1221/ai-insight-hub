@@ -1,7 +1,35 @@
 {
-  "timestamp": "2026-11-28T06:28:47.874327+00:00",
+  "timestamp": "2026-11-29T05:48:39.014593+00:00",
   "count": 24,
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "pubDate": "2026-11-28T20:45:00+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "pubDate": "2026-11-28T18:54:58+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "pubDate": "2026-11-28T17:46:47+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "pubDate": "2026-11-28T14:00:00+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
@@ -115,13 +143,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "pubDate": "2026-11-25T17:35:58+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "How data centers are driving a US natural-gas boom",
       "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
       "pubDate": "2026-11-25T17:00:00+00:00",
@@ -136,13 +157,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "pubDate": "2026-11-25T15:41:43+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "Amazon is reportedly in talks to end Muse AI shopping block",
       "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
       "pubDate": "2026-11-25T14:12:33+00:00",
@@ -150,25 +164,11 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "pubDate": "2026-11-25T14:10:18+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "The Download: AI swamping open records, and firefighting for permafrost",
       "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
       "pubDate": "2026-11-25T13:10:00+00:00",
       "thumbnail": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "pubDate": "2026-11-25T13:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
     }
   ]
 }
