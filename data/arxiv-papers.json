@@ -1,220 +1,220 @@
 {
-  "timestamp": "2026-11-29T05:48:05.040730+00:00",
+  "timestamp": "2026-12-01T14:28:42.938879+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-      "authors": "Weijie Lyu, Zhixin Shu, Yuntian Ke et al.",
-      "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene,",
-      "published": "2026-11-25T18:59:59Z",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "authors": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
+      "published": "2026-11-30T18:59:51Z",
       "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34944v1"
-    },
-    {
-      "title": "Tracking Any Point with Agentic Visual Reasoning",
-      "authors": "Xuweiyi Chen, Jin Yao, Linzhan Mou et al.",
-      "summary": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challengin",
-      "published": "2026-11-25T18:59:58Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34943v1"
-    },
-    {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "authors": "Yalin E. Sagduyu, Tugba Erpek",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an",
-      "published": "2026-11-25T18:59:57Z",
-      "categories": [
-        "cs.NI",
-        "cs.AI",
-        "eess.SP"
-      ],
-      "link": "http://arxiv.org/abs/2611.34942v1"
-    },
-    {
-      "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-      "authors": "Ji Xie, Yanhao Jia, Xiangpeng Yang et al.",
-      "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible",
-      "published": "2026-11-25T18:59:55Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34941v1"
-    },
-    {
-      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
-      "authors": "Yipengjing Sun, Chenyang Wang, Boyao Zhou et al.",
-      "summary": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we fact",
-      "published": "2026-11-25T18:59:46Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34940v1"
-    },
-    {
-      "title": "A Mesh for Every Moment",
-      "authors": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman et al.",
-      "summary": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing d",
-      "published": "2026-11-25T18:59:45Z",
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "link": "http://arxiv.org/abs/2611.34939v1"
-    },
-    {
-      "title": "Tokenisation is not in APX",
-      "authors": "Violeta Kastreva, Philip Whittington, Dennis Komm et al.",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c",
-      "published": "2026-11-25T18:59:38Z",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2611.34938v1"
-    },
-    {
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "authors": "Xueyang Yu, Yifan Jing, Taiming Lu et al.",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the",
-      "published": "2026-11-25T18:59:31Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34935v1"
-    },
-    {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "authors": "Charlie Griffin, Oliver Makins, Asa Cooper Stickland et al.",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev",
-      "published": "2026-11-25T18:59:28Z",
-      "categories": [
-        "cs.LG",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2611.34934v1"
+      "link": "http://arxiv.org/abs/2611.41910v1"
     },
     {
-      "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
-      "authors": "Agelos Kratimenos, Yile Hua, Kostas Daniilidis et al.",
-      "summary": "A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction wi",
-      "published": "2026-11-25T18:59:14Z",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "authors": "Xu He, Runqi Wang, Hejia Chen et al.",
+      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle",
+      "published": "2026-11-30T18:59:50Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2611.34931v1"
+      "link": "http://arxiv.org/abs/2611.41909v1"
     },
     {
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "authors": "Paul Vilars, Vincent Quoc-Huy Trinh, Maria Vakalopoulou et al.",
-      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins",
-      "published": "2026-11-25T18:59:13Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2611.34930v1"
-    },
-    {
-      "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-      "authors": "Baihan Yang, Xin Lin, Yufan Wei et al.",
-      "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion mod",
-      "published": "2026-11-25T18:59:12Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2611.34929v1"
-    },
-    {
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "authors": "Lukas Aichberger, Adam Golinski, Arno Blaas et al.",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde",
-      "published": "2026-11-25T18:59:11Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2611.34928v1"
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "authors": "Lianghui Zhu, Shijie Wang, Xinggang Wang et al.",
-      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne",
-      "published": "2026-11-25T18:58:53Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2611.34923v1"
-    },
-    {
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "authors": "Qihao Lin, Guanxu Chen, Shuhang Zheng et al.",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic",
-      "published": "2026-11-25T18:58:42Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2611.34920v1"
-    },
-    {
-      "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
-      "authors": "Agelos Kratimenos, Kostas Daniilidis, Evangelos Chatzipantazis et al.",
-      "summary": "Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry",
-      "published": "2026-11-25T18:57:29Z",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng et al.",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
+      "published": "2026-11-30T18:59:48Z",
       "categories": [
         "cs.RO",
+        "cs.AI",
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2611.34914v1"
+      "link": "http://arxiv.org/abs/2611.41908v1"
     },
     {
-      "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
-      "authors": "Jiachen An, Sijie Zhao, Le Li et al.",
-      "summary": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and th",
-      "published": "2026-11-25T18:57:14Z",
+      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+      "authors": "Junyuan Xiao, Guangmo Yi, Jingqi Tian et al.",
+      "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or s",
+      "published": "2026-11-30T18:59:38Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2611.34912v1"
+      "link": "http://arxiv.org/abs/2611.41907v1"
     },
     {
-      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
-      "authors": "Shaoteng Liu, Shuai Yang, Wei Huang et al.",
-      "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy",
-      "published": "2026-11-25T18:54:03Z",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou et al.",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
+      "published": "2026-11-30T18:59:37Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "math.OC",
+        "stat.ML"
+      ],
+      "link": "http://arxiv.org/abs/2611.41906v1"
+    },
+    {
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "authors": "Frano Rajič, Yutong Chen, Haofei Xu et al.",
+      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) of",
+      "published": "2026-11-30T18:59:36Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2611.34907v1"
+      "link": "http://arxiv.org/abs/2611.41905v1"
     },
     {
-      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
-      "authors": "Tianru Zhang, Mayank Nautiyal, Hugo Eidmann et al.",
-      "summary": "Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform samp",
-      "published": "2026-11-25T18:53:10Z",
+      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+      "authors": "I-Ting Tsai, Abe Davis, Bharath Hariharan et al.",
+      "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pr",
+      "published": "2026-11-30T18:59:31Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2611.34903v1"
+      "link": "http://arxiv.org/abs/2611.41904v1"
     },
     {
-      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
-      "authors": "Rikard Vinge, Miguel A. Belenguer-Plomer, Isabelle Wittmann et al.",
-      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly",
-      "published": "2026-11-25T18:51:36Z",
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "authors": "Shu Han, Bohan Li, Shuaiwei Wang et al.",
+      "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, servin",
+      "published": "2026-11-30T18:59:29Z",
       "categories": [
         "cs.CV",
-        "cs.AI",
+        "cs.RO"
+      ],
+      "link": "http://arxiv.org/abs/2611.41903v1"
+    },
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu et al.",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
+      "published": "2026-11-30T18:59:23Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2611.41901v1"
+    },
+    {
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "authors": "Iris Liao, Maximilian Krahn, Emre Ulusoy et al.",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ",
+      "published": "2026-11-30T18:55:24Z",
+      "categories": [
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2611.34899v1"
+      "link": "http://arxiv.org/abs/2611.41894v1"
+    },
+    {
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "authors": "Guy Levy, Dana Cohen-Bar, Dor Verbin et al.",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to",
+      "published": "2026-11-30T18:55:21Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2611.41893v1"
+    },
+    {
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "authors": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan et al.",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t",
+      "published": "2026-11-30T18:54:08Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2611.41888v1"
+    },
+    {
+      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "authors": "Dravyansh Sharma",
+      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr",
+      "published": "2026-11-30T18:53:45Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2611.41887v1"
+    },
+    {
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "authors": "Nasma Chaoui, Richard Khoury",
+      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluatin",
+      "published": "2026-11-30T18:52:48Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2611.41884v1"
+    },
+    {
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "authors": "Donghua Zhang",
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an a",
+      "published": "2026-11-30T18:52:13Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2611.41883v1"
+    },
+    {
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "authors": "Dong Chen, Shuai Ge, Yu Fu et al.",
+      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications",
+      "published": "2026-11-30T18:51:01Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2611.41879v1"
+    },
+    {
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "authors": "Ben Krause",
+      "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 1",
+      "published": "2026-11-30T18:49:24Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2611.41874v1"
+    },
+    {
+      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+      "authors": "Tobias Möltner, Peter Manzl, Sebastian Weyrer et al.",
+      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch ",
+      "published": "2026-11-30T18:48:37Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2611.41871v1"
+    },
+    {
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "authors": "Engin Deniz Alpman, Hüseyin Oktay Altun",
+      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only prob",
+      "published": "2026-11-30T18:48:34Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "link": "http://arxiv.org/abs/2611.41870v1"
+    },
+    {
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson et al.",
+      "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely o",
+      "published": "2026-11-30T18:48:23Z",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ],
+      "link": "http://arxiv.org/abs/2611.41869v1"
     }
   ]
 }
