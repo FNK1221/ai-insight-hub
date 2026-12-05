@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T13:04:26.556490+00:00",
-  "count": 6,
+  "timestamp": "2026-12-05T06:12:28.785215+00:00",
+  "count": 7,
   "stories": [
     {
       "title": "Show HN: How much of Hacker News is about AI?",
@@ -49,6 +49,14 @@
       "points": 136,
       "comments": 72,
       "time": "2008-05-09T09:33:38Z"
+    },
+    {
+      "title": "GLM-5.2 is the new leading open weights model on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index",
+      "domain": "artificialanalysis.ai",
+      "points": 916,
+      "comments": 443,
+      "time": "2026-06-17T09:12:00Z"
     }
   ]
 }
