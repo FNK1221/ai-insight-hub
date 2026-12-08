@@ -1,7 +1,98 @@
 {
-  "timestamp": "2026-12-07T06:27:01.940118+00:00",
+  "timestamp": "2026-12-08T09:57:55.812094+00:00",
   "count": 24,
   "items": [
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "pubDate": "2026-12-08T09:40:15+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "pubDate": "2026-12-07T23:21:34+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "pubDate": "2026-12-07T21:23:35+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "pubDate": "2026-12-07T20:00:00+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "pubDate": "2026-12-07T18:28:21+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "pubDate": "2026-12-07T18:26:12+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "pubDate": "2026-12-07T15:47:33+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "pubDate": "2026-12-07T14:09:15+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "pubDate": "2026-12-07T14:00:00+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "pubDate": "2026-12-07T13:10:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "pubDate": "2026-12-07T13:00:00+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "pubDate": "2026-12-07T12:30:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "pubDate": "2026-12-07T11:21:08+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -10,7 +101,7 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "pubDate": "2026-12-06T21:03:40+00:00",
       "thumbnail": "",
@@ -31,13 +122,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "pubDate": "2026-12-06T16:32:36+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "YouTube is demonetizing AI music",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "pubDate": "2026-12-06T16:21:15+00:00",
@@ -52,13 +136,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "pubDate": "2026-12-05T20:22:40+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "pubDate": "2026-12-05T19:49:32+00:00",
@@ -66,46 +143,11 @@
       "source": "The Verge AI"
     },
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "pubDate": "2026-12-05T18:51:03+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "pubDate": "2026-12-05T16:45:11+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "pubDate": "2026-12-05T15:00:00+00:00",
       "thumbnail": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "pubDate": "2026-12-05T01:29:08+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "pubDate": "2026-12-05T00:14:47+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "pubDate": "2026-12-04T22:07:35+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -125,48 +167,6 @@
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "pubDate": "2026-12-04T13:10:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "pubDate": "2026-12-04T12:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "pubDate": "2026-12-04T10:00:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "pubDate": "2026-12-04T10:00:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "pubDate": "2026-12-03T23:15:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "pubDate": "2026-12-03T22:59:14+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "pubDate": "2026-12-03T14:00:00+00:00",
       "thumbnail": "",
       "source": "MIT Tech Review"
     }

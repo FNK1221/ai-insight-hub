@@ -1,226 +1,224 @@
 {
-  "timestamp": "2026-12-06T05:57:45.834741+00:00",
+  "timestamp": "2026-12-08T09:57:18.201984+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "Agentic Geometric Perception",
-      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki et al.",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
-      "published": "2026-12-03T18:59:57Z",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+      "published": "2026-12-07T18:59:56Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.11716v1"
+    },
+    {
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang et al.",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+      "published": "2026-12-07T18:59:56Z",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.06322v1"
+      "link": "http://arxiv.org/abs/2612.11717v1"
     },
     {
-      "title": "Linear? Representation? Hypothesis?",
-      "authors": "Benjamin Heinzerling, Kentaro Inui",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
-      "published": "2026-12-03T18:59:56Z",
-      "categories": [
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.06321v1"
-    },
-    {
-      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-      "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa et al.",
-      "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con",
-      "published": "2026-12-03T18:59:56Z",
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "authors": "Xingyu Chen, Yue Chen, Huachen Gao et al.",
+      "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory",
+      "published": "2026-12-07T18:59:47Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06320v1"
+      "link": "http://arxiv.org/abs/2612.11715v1"
     },
     {
-      "title": "Learning to Learn Experiential Knowledge",
-      "authors": "Tong Chen, Teng Xiao, Mohan Cao et al.",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
-      "published": "2026-12-03T18:59:55Z",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": "Zehan Zheng, Wei Cao, Chenlong Wang et al.",
+      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
+      "published": "2026-12-07T18:59:32Z",
       "categories": [
-        "cs.CL",
-        "cs.LG"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06319v1"
+      "link": "http://arxiv.org/abs/2612.11712v1"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-      "published": "2026-12-03T18:59:52Z",
+      "title": "Action Decision Models for Computer Use",
+      "authors": "Zixian Ma, Piotr Teterwak, David An et al.",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
+      "published": "2026-12-07T18:59:22Z",
       "categories": [
-        "cs.CV",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.06318v1"
+      "link": "http://arxiv.org/abs/2612.11711v1"
     },
     {
-      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-      "authors": "Haodi Weng, Bohan Li, Tong Zhao et al.",
-      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whet",
-      "published": "2026-12-03T18:59:47Z",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
+      "published": "2026-12-07T18:59:22Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "link": "http://arxiv.org/abs/2612.11710v1"
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei et al.",
+      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na",
+      "published": "2026-12-07T18:59:18Z",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
-      "link": "http://arxiv.org/abs/2612.06316v1"
+      "link": "http://arxiv.org/abs/2612.11709v1"
     },
     {
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "authors": "Ziqi Ye, Zepeng Xin, Zhen Zou et al.",
-      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt",
-      "published": "2026-12-03T18:59:46Z",
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "authors": "Zixiang Zhao, Yanfei Gong, Hyojun Go et al.",
+      "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener",
+      "published": "2026-12-07T18:58:55Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06315v1"
+      "link": "http://arxiv.org/abs/2612.11706v1"
     },
     {
-      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-      "authors": "Yusuf Dalva, Arpit Bansal, Ashwini Pokle et al.",
-      "summary": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while th",
-      "published": "2026-12-03T18:59:45Z",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "authors": "Margarida Ferreira, Inês Lynce, Ruben Martins et al.",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task",
+      "published": "2026-12-07T18:58:19Z",
       "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.06314v1"
-    },
-    {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "authors": "Jerry Xiong, Ying Shen, Ismini Lourentzou et al.",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
-      "published": "2026-12-03T18:59:23Z",
-      "categories": [
-        "cs.CV",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.06312v1"
+      "link": "http://arxiv.org/abs/2612.11704v1"
     },
     {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "authors": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
-      "published": "2026-12-03T18:59:22Z",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.06311v1"
-    },
-    {
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "authors": "Hao Phung, Matan Levy, Kfir Aberman et al.",
-      "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source ",
-      "published": "2026-12-03T18:59:11Z",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu et al.",
+      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode",
+      "published": "2026-12-07T18:57:21Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06310v1"
+      "link": "http://arxiv.org/abs/2612.11702v1"
     },
     {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "authors": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald et al.",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
-      "published": "2026-12-03T18:59:09Z",
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Mustansar Fiaz et al.",
+      "summary": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision",
+      "published": "2026-12-07T18:57:19Z",
       "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06308v1"
+      "link": "http://arxiv.org/abs/2612.11701v1"
     },
     {
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "authors": "Ryo Sakai, Kohei Suzuki",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi",
-      "published": "2026-12-03T18:59:09Z",
+      "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+      "authors": "Chih-Hao Lin, Jin Huang, Haoxiang Li et al.",
+      "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tok",
+      "published": "2026-12-07T18:57:03Z",
       "categories": [
-        "quant-ph",
-        "cs.LG"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.06309v1"
+      "link": "http://arxiv.org/abs/2612.11698v1"
     },
     {
-      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
-      "authors": "Zuhao Liu, Tolga Birdal",
-      "summary": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric ne",
-      "published": "2026-12-03T18:59:04Z",
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "stat.ML"
-      ],
-      "link": "http://arxiv.org/abs/2612.06306v1"
-    },
-    {
-      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "authors": "Ryo Sakai, Yu Yamashiro",
-      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su",
-      "published": "2026-12-03T18:59:02Z",
-      "categories": [
-        "quant-ph",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.06305v1"
-    },
-    {
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "authors": "Florent Chiaroni, Ola Ahmad",
-      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
-      "published": "2026-12-03T18:59:00Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.06304v1"
-    },
-    {
-      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
-      "authors": "Jaume Ivars Grimalt",
-      "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe",
-      "published": "2026-12-03T18:58:53Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.06303v1"
-    },
-    {
-      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "authors": "Maya Vishnevsky, Shelly Golan, Guy Ohayon et al.",
-      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training da",
-      "published": "2026-12-03T18:58:47Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.GR",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.06302v1"
-    },
-    {
-      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
-      "authors": "Jinbin Bai, Yuanzhi Zhu, Zheng Lu et al.",
-      "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video",
-      "published": "2026-12-03T18:57:07Z",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
+      "published": "2026-12-07T18:54:29Z",
       "categories": [
         "cs.LG",
-        "cs.CV"
+        "cs.AI",
+        "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.06298v1"
+      "link": "http://arxiv.org/abs/2612.11691v1"
     },
     {
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "authors": "Mingfei Chen, Amrita Mazumdar, Elie Aljalbout et al.",
-      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interac",
-      "published": "2026-12-03T18:57:03Z",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "authors": "Arjun Rao, Nishant Gopinath",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
+      "published": "2026-12-07T18:54:03Z",
       "categories": [
-        "cs.RO",
+        "cs.IR",
         "cs.AI",
-        "cs.CV",
-        "cs.HC"
+        "cs.DB"
       ],
-      "link": "http://arxiv.org/abs/2612.06297v1"
+      "link": "http://arxiv.org/abs/2612.11688v1"
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh et al.",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
+      "published": "2026-12-07T18:53:35Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.11687v1"
+    },
+    {
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "authors": "Jiahan Zhang, Shaoteng Liu, Tianyu Wang et al.",
+      "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a ",
+      "published": "2026-12-07T18:53:34Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.11686v1"
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "authors": "Md Nabi Newaz Khan, Yu Bi",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met",
+      "published": "2026-12-07T18:52:31Z",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "link": "http://arxiv.org/abs/2612.11681v1"
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "authors": "Surbhi Goel, Meena Jagadeesan, Michael Kearns et al.",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t",
+      "published": "2026-12-07T18:51:25Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "econ.TH"
+      ],
+      "link": "http://arxiv.org/abs/2612.11677v1"
+    },
+    {
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "authors": "Pedro Chumpitaz-Flores, Oscar Miranda",
+      "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the",
+      "published": "2026-12-07T18:50:59Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.11676v1"
+    },
+    {
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "authors": "Omer Haq",
+      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically commun",
+      "published": "2026-12-07T18:50:24Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "link": "http://arxiv.org/abs/2612.11675v1"
     }
   ]
 }
