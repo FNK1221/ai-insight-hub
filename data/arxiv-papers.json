@@ -1,230 +1,224 @@
 {
-  "timestamp": "2026-12-09T09:52:22.846497+00:00",
+  "timestamp": "2026-12-11T13:50:05.223259+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-      "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang et al.",
-      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions",
-      "published": "2026-12-08T18:59:59Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.13701v1"
-    },
-    {
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "authors": "Mengting Chen, Zuan Gao, Taihang Hu et al.",
-      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ",
-      "published": "2026-12-08T18:59:55Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.13700v1"
-    },
-    {
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "authors": "Xiaoyu Liu, Yongdong Luo, Yuhao Chen et al.",
-      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, e",
-      "published": "2026-12-08T18:59:53Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.13699v1"
-    },
-    {
-      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
-      "authors": "Yunshan Li, Runyi Yang, Qiaoyu Zhu et al.",
-      "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provid",
-      "published": "2026-12-08T18:59:35Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.13697v1"
-    },
-    {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al.",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
-      "published": "2026-12-08T18:56:50Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.SD"
-      ],
-      "link": "http://arxiv.org/abs/2612.13684v1"
-    },
-    {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
-      "published": "2026-12-08T18:55:21Z",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
+      "published": "2026-12-10T18:59:59Z",
       "categories": [
         "cs.CV",
         "cs.AI",
-        "cs.GR"
-      ],
-      "link": "http://arxiv.org/abs/2612.13678v1"
-    },
-    {
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL",
-      "published": "2026-12-08T18:54:25Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.13675v1"
-    },
-    {
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis et al.",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f",
-      "published": "2026-12-08T18:53:15Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.13673v1"
-    },
-    {
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "authors": "Mina Mikhael",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio",
-      "published": "2026-12-08T18:46:57Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.13667v1"
-    },
-    {
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "authors": "Takuo Hamaguchi",
-      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro",
-      "published": "2026-12-08T18:41:26Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.13660v1"
-    },
-    {
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "authors": "Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh et al.",
-      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and",
-      "published": "2026-12-08T18:40:24Z",
-      "categories": [
-        "q-bio.NC",
-        "cs.CL",
-        "q-bio.QM"
-      ],
-      "link": "http://arxiv.org/abs/2612.13658v1"
-    },
-    {
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "authors": "Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti et al.",
-      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines w",
-      "published": "2026-12-08T18:38:55Z",
-      "categories": [
-        "hep-ph",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.13657v1"
-    },
-    {
-      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "authors": "Zhe Dong",
-      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Crite",
-      "published": "2026-12-08T18:35:04Z",
-      "categories": [
-        "cs.LG",
         "cs.IR"
       ],
-      "link": "http://arxiv.org/abs/2612.13650v1"
+      "link": "http://arxiv.org/abs/2612.17347v1"
     },
     {
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc",
-      "published": "2026-12-08T18:28:55Z",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "authors": "Hongyang Du, Yunfei Xie, Cheng Wan et al.",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet",
+      "published": "2026-12-10T18:59:58Z",
       "categories": [
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.13645v1"
+      "link": "http://arxiv.org/abs/2612.17346v1"
     },
     {
-      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
-      "authors": "Facundo Mémoli, Tom Needham, Trung Nghia Nguyen et al.",
-      "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probab",
-      "published": "2026-12-08T18:28:40Z",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang et al.",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit met",
+      "published": "2026-12-10T18:59:56Z",
       "categories": [
-        "math.MG",
-        "cs.CG",
-        "cs.LG",
-        "stat.ML"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.13644v1"
+      "link": "http://arxiv.org/abs/2612.17345v1"
     },
     {
-      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-      "authors": "Donggang Li, Yifan Zhou, Peiyuan Zhang et al.",
-      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency",
-      "published": "2026-12-08T18:24:07Z",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": "Md Haider Zama, David Romero, Salman Khan et al.",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k",
+      "published": "2026-12-10T18:59:55Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.17344v1"
+    },
+    {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan et al.",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately",
+      "published": "2026-12-10T18:59:54Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.17342v1"
+    },
+    {
+      "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+      "authors": "Mengyu Yang, Oriol Nieto, Johannes Imort et al.",
+      "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound sourc",
+      "published": "2026-12-10T18:59:54Z",
+      "categories": [
+        "cs.CV",
+        "cs.SD"
+      ],
+      "link": "http://arxiv.org/abs/2612.17343v1"
+    },
+    {
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "authors": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate",
+      "published": "2026-12-10T18:59:51Z",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "link": "http://arxiv.org/abs/2612.17340v1"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
+      "published": "2026-12-10T18:59:33Z",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.13637v1"
+      "link": "http://arxiv.org/abs/2612.17336v1"
     },
     {
-      "title": "Noise Schedule Tuning for Flow Matching",
-      "authors": "Maria-Florina Balcan, Nicholas M. Boffi, Andreas Kalavas et al.",
-      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates d",
-      "published": "2026-12-08T18:23:03Z",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon et al.",
+      "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existi",
+      "published": "2026-12-10T18:59:32Z",
       "categories": [
-        "cs.LG",
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.17335v1"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "authors": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al.",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ",
+      "published": "2026-12-10T18:59:30Z",
+      "categories": [
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.13634v1"
+      "link": "http://arxiv.org/abs/2612.17333v1"
     },
     {
-      "title": "Safe Deployment-Time Learning from Untrusted Users",
-      "authors": "Derda Kaymak, Bing Liu",
-      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classi",
-      "published": "2026-12-08T18:23:03Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.13633v1"
-    },
-    {
-      "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
-      "authors": "Cumhur Erkut, Daniel Zielasko",
-      "summary": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a gener",
-      "published": "2026-12-08T18:15:34Z",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "authors": "Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al.",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu",
+      "published": "2026-12-10T18:58:48Z",
       "categories": [
         "cs.HC",
-        "cs.LG",
-        "stat.ML"
+        "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.13629v1"
+      "link": "http://arxiv.org/abs/2612.17326v1"
     },
     {
-      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
-      "authors": "Manjeet Singh",
-      "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages",
-      "published": "2026-12-08T18:14:05Z",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian et al.",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
+      "published": "2026-12-10T18:58:45Z",
       "categories": [
-        "cs.PL",
-        "cs.AR",
-        "cs.DC",
+        "cs.RO",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.17324v1"
+    },
+    {
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "authors": "Deheng Zhang, Letian Shi, Sayan Deb Sarkar et al.",
+      "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the t",
+      "published": "2026-12-10T18:58:24Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.17323v1"
+    },
+    {
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "authors": "Yulun Zhang, Ren-jian Wang, Zixiang Jiang et al.",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous",
+      "published": "2026-12-10T18:58:23Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "link": "http://arxiv.org/abs/2612.17322v1"
+    },
+    {
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "authors": "Rebecca Farina, Allen Goodman, Nikita Makarov et al.",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve",
+      "published": "2026-12-10T18:58:07Z",
+      "categories": [
+        "stat.ML",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.13627v1"
+      "link": "http://arxiv.org/abs/2612.17321v1"
+    },
+    {
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "authors": "Tommaso Green, Ava Batchkala, Henry Conklin et al.",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta",
+      "published": "2026-12-10T18:57:36Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.17319v1"
+    },
+    {
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "authors": "Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen et al.",
+      "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical ground",
+      "published": "2026-12-10T18:57:09Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.17316v1"
+    },
+    {
+      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+      "authors": "Axel Huebl, Chad E. Mitchell",
+      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which mak",
+      "published": "2026-12-10T18:56:30Z",
+      "categories": [
+        "physics.acc-ph",
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "link": "http://arxiv.org/abs/2612.17314v1"
+    },
+    {
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "authors": "Soham Lahiri, Bikash Santra",
+      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that",
+      "published": "2026-12-10T18:56:02Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.17312v1"
+    },
+    {
+      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+      "authors": "Dinura Dissanayake, Vishal M. Patel",
+      "summary": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at ",
+      "published": "2026-12-10T18:55:02Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.17307v1"
     }
   ]
 }
