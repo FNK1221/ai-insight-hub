@@ -1,7 +1,77 @@
 {
-  "timestamp": "2026-12-11T13:50:41.031619+00:00",
+  "timestamp": "2026-12-12T13:48:01.917885+00:00",
   "count": 24,
   "items": [
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "pubDate": "2026-12-12T12:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "pubDate": "2026-12-12T00:11:21+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "pubDate": "2026-12-11T23:13:05+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "pubDate": "2026-12-11T20:57:05+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "pubDate": "2026-12-11T19:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "pubDate": "2026-12-11T18:23:07+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "pubDate": "2026-12-11T16:10:27+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "pubDate": "2026-12-11T16:05:06+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "pubDate": "2026-12-11T15:59:27+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "pubDate": "2026-12-11T15:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -17,7 +87,7 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
       "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "pubDate": "2026-12-11T13:00:00+00:00",
       "thumbnail": "",
@@ -99,76 +169,6 @@
       "pubDate": "2026-12-10T18:49:39+00:00",
       "thumbnail": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "pubDate": "2026-12-10T17:37:01+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "pubDate": "2026-12-10T16:39:55+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "pubDate": "2026-12-10T16:00:00+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "pubDate": "2026-12-10T15:20:13+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "pubDate": "2026-12-10T15:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "pubDate": "2026-12-10T14:58:02+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "pubDate": "2026-12-10T14:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "pubDate": "2026-12-10T13:10:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "pubDate": "2026-12-10T13:00:00+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "pubDate": "2026-12-10T11:00:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
     }
   ]
 }
