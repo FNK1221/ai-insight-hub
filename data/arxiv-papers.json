@@ -1,224 +1,221 @@
 {
-  "timestamp": "2026-12-13T11:51:34.508040+00:00",
+  "timestamp": "2026-12-14T12:38:01.551793+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
-      "published": "2026-12-10T18:59:59Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.IR"
-      ],
-      "link": "http://arxiv.org/abs/2612.17347v1"
-    },
-    {
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "authors": "Hongyang Du, Yunfei Xie, Cheng Wan et al.",
-      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet",
-      "published": "2026-12-10T18:59:58Z",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao et al.",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing",
+      "published": "2026-12-11T18:59:59Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.17346v1"
+      "link": "http://arxiv.org/abs/2612.19038v1"
     },
     {
-      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-      "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang et al.",
-      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit met",
-      "published": "2026-12-10T18:59:56Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.17345v1"
-    },
-    {
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "authors": "Md Haider Zama, David Romero, Salman Khan et al.",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k",
-      "published": "2026-12-10T18:59:55Z",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.17344v1"
-    },
-    {
-      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-      "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan et al.",
-      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately",
-      "published": "2026-12-10T18:59:54Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.17342v1"
-    },
-    {
-      "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
-      "authors": "Mengyu Yang, Oriol Nieto, Johannes Imort et al.",
-      "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound sourc",
-      "published": "2026-12-10T18:59:54Z",
-      "categories": [
-        "cs.CV",
-        "cs.SD"
-      ],
-      "link": "http://arxiv.org/abs/2612.17343v1"
-    },
-    {
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "authors": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate",
-      "published": "2026-12-10T18:59:51Z",
-      "categories": [
-        "physics.chem-ph",
-        "cs.LG",
-        "q-bio.BM"
-      ],
-      "link": "http://arxiv.org/abs/2612.17340v1"
-    },
-    {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
-      "published": "2026-12-10T18:59:33Z",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "authors": "Qinpei Luo, Ruichun Ma, Xinyu Zhang et al.",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer",
+      "published": "2026-12-11T18:59:57Z",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.17336v1"
+      "link": "http://arxiv.org/abs/2612.19037v1"
     },
     {
-      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-      "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon et al.",
-      "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existi",
-      "published": "2026-12-10T18:59:32Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.17335v1"
-    },
-    {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "authors": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al.",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ",
-      "published": "2026-12-10T18:59:30Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.17333v1"
-    },
-    {
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "authors": "Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al.",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu",
-      "published": "2026-12-10T18:58:48Z",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.17326v1"
-    },
-    {
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian et al.",
-      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
-      "published": "2026-12-10T18:58:45Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.17324v1"
-    },
-    {
-      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
-      "authors": "Deheng Zhang, Letian Shi, Sayan Deb Sarkar et al.",
-      "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the t",
-      "published": "2026-12-10T18:58:24Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.17323v1"
-    },
-    {
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "authors": "Yulun Zhang, Ren-jian Wang, Zixiang Jiang et al.",
-      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous",
-      "published": "2026-12-10T18:58:23Z",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": "Sara Pieri, Paul Pacaud, Josef Sivic et al.",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap",
+      "published": "2026-12-11T18:59:41Z",
       "categories": [
         "cs.RO",
         "cs.AI",
-        "cs.NE"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.17322v1"
+      "link": "http://arxiv.org/abs/2612.19034v1"
     },
     {
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "authors": "Rebecca Farina, Allen Goodman, Nikita Makarov et al.",
-      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve",
-      "published": "2026-12-10T18:58:07Z",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "authors": "Yining Yuan, Weiru Liu, Nirav Ajmeri et al.",
+      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalise",
+      "published": "2026-12-11T18:59:07Z",
       "categories": [
-        "stat.ML",
+        "cs.MA",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.19031v1"
+    },
+    {
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "authors": "Syamantak Kumar, Brian Jiang, Noah Golowich et al.",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered late",
+      "published": "2026-12-11T18:59:06Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.17321v1"
+      "link": "http://arxiv.org/abs/2612.19030v1"
     },
     {
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "authors": "Tommaso Green, Ava Batchkala, Henry Conklin et al.",
-      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta",
-      "published": "2026-12-10T18:57:36Z",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "authors": "Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou et al.",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in dat",
+      "published": "2026-12-11T18:59:04Z",
       "categories": [
-        "cs.LG",
-        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.19029v1"
+    },
+    {
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "authors": "Jenny Kunz",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendere",
+      "published": "2026-12-11T18:58:56Z",
+      "categories": [
         "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.17319v1"
+      "link": "http://arxiv.org/abs/2612.19027v1"
     },
     {
-      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
-      "authors": "Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen et al.",
-      "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical ground",
-      "published": "2026-12-10T18:57:09Z",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "authors": "Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu et al.",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful fo",
+      "published": "2026-12-11T18:58:44Z",
       "categories": [
-        "cs.CV"
+        "cs.MA",
+        "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.17316v1"
+      "link": "http://arxiv.org/abs/2612.19026v1"
     },
     {
-      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-      "authors": "Axel Huebl, Chad E. Mitchell",
-      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which mak",
-      "published": "2026-12-10T18:56:30Z",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "authors": "Guoyue Xu, Renzheng Zhang, Yuhan Liu et al.",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, ",
+      "published": "2026-12-11T18:57:36Z",
       "categories": [
-        "physics.acc-ph",
-        "cs.LG",
-        "physics.comp-ph"
+        "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.17314v1"
+      "link": "http://arxiv.org/abs/2612.19022v1"
     },
     {
-      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-      "authors": "Soham Lahiri, Bikash Santra",
-      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that",
-      "published": "2026-12-10T18:56:02Z",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar et al.",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and the",
+      "published": "2026-12-11T18:56:09Z",
       "categories": [
-        "cs.CV",
         "cs.AI",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.17312v1"
+      "link": "http://arxiv.org/abs/2612.19018v1"
     },
     {
-      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
-      "authors": "Dinura Dissanayake, Vishal M. Patel",
-      "summary": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at ",
-      "published": "2026-12-10T18:55:02Z",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "authors": "Sabrina Reguyal, Noah D. Goodman",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-",
+      "published": "2026-12-11T18:56:07Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.19017v1"
+    },
+    {
+      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+      "authors": "Jianyao Yin, Luca Arnaboldi, Pascal Berrang et al.",
+      "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity",
+      "published": "2026-12-11T18:55:43Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.19015v1"
+    },
+    {
+      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+      "authors": "Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel et al.",
+      "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of",
+      "published": "2026-12-11T18:55:07Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.17307v1"
+      "link": "http://arxiv.org/abs/2612.19012v1"
+    },
+    {
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "authors": "Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui et al.",
+      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), th",
+      "published": "2026-12-11T18:50:37Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.19001v1"
+    },
+    {
+      "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+      "authors": "Lidiia Shchichko, Satyaveer S. Chauhan, Erick Delage et al.",
+      "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisio",
+      "published": "2026-12-11T18:48:56Z",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.18998v1"
+    },
+    {
+      "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+      "authors": "Matteo Morellini, Francesco Gentile, Davide Talon et al.",
+      "summary": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without ",
+      "published": "2026-12-11T18:46:21Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.18990v1"
+    },
+    {
+      "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+      "authors": "Mahyar Ghazanfari, Milad Heidari Sorkhehdizaj, Peng Wei et al.",
+      "summary": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the ",
+      "published": "2026-12-11T18:43:33Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.18988v1"
+    },
+    {
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang et al.",
+      "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned vi",
+      "published": "2026-12-11T18:42:05Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.18985v1"
+    },
+    {
+      "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+      "authors": "Vishal Das, Vivek Khetan",
+      "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-d",
+      "published": "2026-12-11T18:33:13Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.18975v1"
+    },
+    {
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "authors": "Chang Meng, Xiangfei Hu, Yuyang Ye et al.",
+      "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and visio",
+      "published": "2026-12-11T18:32:52Z",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.18973v1"
     }
   ]
 }
