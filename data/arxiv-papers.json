@@ -1,220 +1,221 @@
 {
-  "timestamp": "2026-12-16T11:06:08.466139+00:00",
+  "timestamp": "2026-12-19T03:58:52.635349+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al.",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i",
-      "published": "2026-12-15T18:59:39Z",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al.",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+      "published": "2026-12-17T18:59:59Z",
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.CL",
+        "cs.IR"
       ],
-      "link": "http://arxiv.org/abs/2612.25148v1"
+      "link": "http://arxiv.org/abs/2612.29450v1"
     },
     {
-      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-      "authors": "Mehar Khurana, Nikhil Keetha, Khiem Vuong et al.",
-      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inher",
-      "published": "2026-12-15T18:59:02Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.25145v1"
-    },
-    {
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "authors": "Yuze Cai, Zehao Wen, Justin Ely et al.",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot",
-      "published": "2026-12-15T18:59:02Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.25144v1"
-    },
-    {
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "authors": "Viet Nguyen, Chi Tran, Anh Nguyen et al.",
-      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi",
-      "published": "2026-12-15T18:58:43Z",
-      "categories": [
-        "cs.CV",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.25141v1"
-    },
-    {
-      "title": "Tour the World Using Internet Photos",
-      "authors": "Laith Tahboub, Vinayak Gupta, Hadi Alzayer et al.",
-      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the ob",
-      "published": "2026-12-15T18:58:38Z",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu et al.",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ",
+      "published": "2026-12-17T18:59:59Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.25140v1"
+      "link": "http://arxiv.org/abs/2612.29449v1"
     },
     {
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "authors": "Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al.",
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep",
-      "published": "2026-12-15T18:58:23Z",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "authors": "Connor Dunlop, Pinar Yanardag",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient v",
+      "published": "2026-12-17T18:59:58Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.29448v1"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
+      "published": "2026-12-17T18:59:58Z",
       "categories": [
         "cs.CV",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.25139v1"
+      "link": "http://arxiv.org/abs/2612.29447v1"
     },
     {
-      "title": "SELFPro: Single Image to Editable Element-Level Facade Programs",
-      "authors": "Jiyeon Han, Hiroo Maruyama, Lang Sheng Yun et al.",
-      "summary": "We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elemen",
-      "published": "2026-12-15T18:58:07Z",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
+      "published": "2026-12-17T18:59:57Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.29444v1"
+    },
+    {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse et al.",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events",
+      "published": "2026-12-17T18:59:57Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.25137v1"
+      "link": "http://arxiv.org/abs/2612.29445v1"
     },
     {
-      "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
-      "authors": "Tianye Ding, Qixing Huang, Georgios Pavlakos et al.",
-      "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connectio",
-      "published": "2026-12-15T18:57:27Z",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "authors": "Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar et al.",
+      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input",
+      "published": "2026-12-17T18:59:57Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.25136v1"
+      "link": "http://arxiv.org/abs/2612.29446v1"
     },
     {
-      "title": "The Case for Machine Cognition",
-      "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al.",
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the",
-      "published": "2026-12-15T18:57:25Z",
+      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+      "authors": "Jameel Hassan, Vishal M. Patel",
+      "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance var",
+      "published": "2026-12-17T18:59:51Z",
       "categories": [
-        "cs.AI",
-        "cs.CL"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.25135v1"
+      "link": "http://arxiv.org/abs/2612.29443v1"
     },
     {
-      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "authors": "Benjamin Huth, Daniel Murnane",
-      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p",
-      "published": "2026-12-15T18:56:58Z",
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang et al.",
+      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static",
+      "published": "2026-12-17T18:59:50Z",
       "categories": [
-        "hep-ex",
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.29442v1"
+    },
+    {
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li et al.",
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, li",
+      "published": "2026-12-17T18:59:45Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "link": "http://arxiv.org/abs/2612.29441v1"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "authors": "Andreas Bjerregaard, Ole Winther",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
+      "published": "2026-12-17T18:59:35Z",
+      "categories": [
         "cs.LG",
-        "physics.ins-det"
-      ],
-      "link": "http://arxiv.org/abs/2612.25133v1"
-    },
-    {
-      "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
-      "authors": "Dalia Alzu'bi, A. Ben Hamza",
-      "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the",
-      "published": "2026-12-15T18:56:31Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.25130v1"
-    },
-    {
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "authors": "Haochen Luo Qi Liu",
-      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a",
-      "published": "2026-12-15T18:56:04Z",
-      "categories": [
-        "cs.SD",
         "cs.AI",
         "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.25128v1"
+      "link": "http://arxiv.org/abs/2612.29437v1"
     },
     {
-      "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation",
-      "authors": "Kevin Sheridan, Andrea Cohen, True Price et al.",
-      "summary": "Visual disambiguation ,differentiating images of similar structures or places, remains a critical challenge in 3D reconstruction from photo collections. Recent works have successfully used geometrical",
-      "published": "2026-12-15T18:54:38Z",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "authors": "Zehao Chen, Guojun Liu",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
+      "published": "2026-12-17T18:59:19Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.29435v1"
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "authors": "Eliot Xing, Eric Heiden, Miles Macklin et al.",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ",
+      "published": "2026-12-17T18:58:36Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.29429v1"
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li et al.",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho",
+      "published": "2026-12-17T18:58:00Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.29424v1"
+    },
+    {
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "authors": "Tommaso Galliena, Austin T. Wang, Angel X. Chang et al.",
+      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather",
+      "published": "2026-12-17T18:57:40Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.29421v1"
+    },
+    {
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan et al.",
+      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a",
+      "published": "2026-12-17T18:57:06Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.25124v1"
+      "link": "http://arxiv.org/abs/2612.29418v1"
     },
     {
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "authors": "Weiye Hu, Baijun Chen, Zhangzheng Tu et al.",
-      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho",
-      "published": "2026-12-15T18:54:04Z",
+      "title": "Executable annotations of SAE features",
+      "authors": "Aditya N. Singh",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na",
+      "published": "2026-12-17T18:56:59Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.29416v1"
+    },
+    {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh et al.",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si",
+      "published": "2026-12-17T18:56:48Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "link": "http://arxiv.org/abs/2612.29415v1"
+    },
+    {
+      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+      "authors": "Yiming Huang, Wojciech Zielonka, Siwei Zhang et al.",
+      "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or j",
+      "published": "2026-12-17T18:56:38Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.29413v1"
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan et al.",
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remain",
+      "published": "2026-12-17T18:56:28Z",
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.25122v1"
-    },
-    {
-      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-      "authors": "Borun Shi, Alfred Clemedtson",
-      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ",
-      "published": "2026-12-15T18:50:58Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.25112v1"
-    },
-    {
-      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
-      "authors": "Yuxin Wu, Hongteng Xu",
-      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods ",
-      "published": "2026-12-15T18:50:03Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.25108v1"
-    },
-    {
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "authors": "Xuan Zhong Feng, Keying Lyu, Anas H. Alzahrani et al.",
-      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burde",
-      "published": "2026-12-15T18:44:49Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.25099v1"
-    },
-    {
-      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-      "authors": "Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al.",
-      "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m",
-      "published": "2026-12-15T18:43:33Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.25092v1"
-    },
-    {
-      "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
-      "authors": "Andrzej Kaczmarczyk, Šimon Schierreich",
-      "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding wh",
-      "published": "2026-12-15T18:42:45Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.25088v1"
-    },
-    {
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "authors": "Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam et al.",
-      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks.",
-      "published": "2026-12-15T18:42:20Z",
-      "categories": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG",
-        "eess.SP"
-      ],
-      "link": "http://arxiv.org/abs/2612.25084v1"
+      "link": "http://arxiv.org/abs/2612.29411v1"
     }
   ]
 }
