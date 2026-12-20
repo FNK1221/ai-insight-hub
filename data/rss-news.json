@@ -1,7 +1,42 @@
 {
-  "timestamp": "2026-12-19T03:59:28.690173+00:00",
+  "timestamp": "2026-12-20T03:48:40.033368+00:00",
   "count": 24,
   "items": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "pubDate": "2026-12-19T20:43:28+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "pubDate": "2026-12-19T20:05:57+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "pubDate": "2026-12-19T15:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "pubDate": "2026-12-19T14:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -115,20 +150,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "pubDate": "2026-12-17T20:52:29+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "pubDate": "2026-12-17T19:55:41+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "pubDate": "2026-12-17T18:53:08+00:00",
@@ -148,27 +169,6 @@
       "pubDate": "2026-12-17T18:12:25+00:00",
       "thumbnail": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "pubDate": "2026-12-17T15:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "pubDate": "2026-12-17T13:30:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "pubDate": "2026-12-17T13:10:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
     }
   ]
 }
