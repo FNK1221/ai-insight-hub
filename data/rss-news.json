@@ -1,7 +1,112 @@
 {
-  "timestamp": "2026-12-23T04:55:01.579983+00:00",
+  "timestamp": "2026-12-24T05:01:06.201385+00:00",
   "count": 24,
   "items": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "pubDate": "2026-12-23T22:19:38+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "pubDate": "2026-12-23T18:51:10+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubDate": "2026-12-23T18:12:10+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "pubDate": "2026-12-23T17:00:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "pubDate": "2026-12-23T17:00:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "pubDate": "2026-12-23T17:00:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubDate": "2026-12-23T16:43:29+00:00",
+      "thumbnail": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "pubDate": "2026-12-23T16:07:21+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "pubDate": "2026-12-23T15:13:22+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "pubDate": "2026-12-23T14:03:21+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "pubDate": "2026-12-23T13:10:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "pubDate": "2026-12-23T12:30:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "pubDate": "2026-12-23T12:00:00+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "pubDate": "2026-12-23T10:39:56+00:00",
+      "thumbnail": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "pubDate": "2026-12-23T10:00:00+00:00",
+      "thumbnail": "",
+      "source": "MIT Tech Review"
+    },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -62,111 +167,6 @@
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "pubDate": "2026-12-22T13:27:18+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "pubDate": "2026-12-22T13:10:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "pubDate": "2026-12-22T10:41:22+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "pubDate": "2026-12-22T10:00:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "pubDate": "2026-12-22T10:00:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "pubDate": "2026-12-21T23:05:26+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "pubDate": "2026-12-21T21:55:48+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "pubDate": "2026-12-21T21:35:40+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "pubDate": "2026-12-21T20:14:47+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "pubDate": "2026-12-21T19:30:00+00:00",
-      "thumbnail": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "pubDate": "2026-12-21T19:26:41+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "pubDate": "2026-12-21T19:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "pubDate": "2026-12-21T15:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "pubDate": "2026-12-21T14:00:00+00:00",
-      "thumbnail": "",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "pubDate": "2026-12-21T13:10:00+00:00",
-      "thumbnail": "",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "pubDate": "2026-12-21T12:00:00+00:00",
       "thumbnail": "",
       "source": "The Verge AI"
     }
