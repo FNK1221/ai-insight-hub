@@ -1,221 +1,221 @@
 {
-  "timestamp": "2026-12-19T03:58:52.635349+00:00",
+  "timestamp": "2026-12-25T04:47:04.401893+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al.",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
-      "published": "2026-12-17T18:59:59Z",
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "authors": "Zanming Huang, Zixun Huang, Cho-Ying Wu et al.",
+      "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-po",
+      "published": "2026-12-24T18:44:36Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41410v1"
+    },
+    {
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "authors": "Shengrong Gu, Peiyan Guan, Yequan Bie et al.",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-",
+      "published": "2026-12-24T18:44:24Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41409v1"
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "authors": "Hazel Mak",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ",
+      "published": "2026-12-24T18:43:56Z",
+      "categories": [
+        "math.GR",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.41408v1"
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "authors": "Mehmet Iscan",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ",
+      "published": "2026-12-24T18:43:14Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.41406v1"
+    },
+    {
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "authors": "Om Govind Jha, Manoj Bamniya, Ayon Borthakur et al.",
+      "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM),",
+      "published": "2026-12-24T18:42:00Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41405v1"
+    },
+    {
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "authors": "Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al.",
+      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se",
+      "published": "2026-12-24T18:41:13Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.41404v1"
+    },
+    {
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "authors": "Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al.",
+      "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda",
+      "published": "2026-12-24T18:38:45Z",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "stat.ML"
+      ],
+      "link": "http://arxiv.org/abs/2612.41400v1"
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ",
+      "published": "2026-12-24T18:37:23Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.41397v1"
+    },
+    {
+      "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+      "authors": "Sumit Chaturvedi, Suvrat Chaturvedi, Julie Dorsey et al.",
+      "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitl",
+      "published": "2026-12-24T18:34:59Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41394v1"
+    },
+    {
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "authors": "Dick Arends, Pim Otte, Mikołaj Pujanek et al.",
+      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives add",
+      "published": "2026-12-24T18:33:29Z",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "link": "http://arxiv.org/abs/2612.41392v1"
+    },
+    {
+      "title": "CoreCalc: A Core Sequent Calculus Tool",
+      "authors": "Jørgen Villadsen",
+      "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof sys",
+      "published": "2026-12-24T18:33:08Z",
+      "categories": [
+        "cs.LO",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.41391v1"
+    },
+    {
+      "title": "Disease Foundation",
+      "authors": "Pedro R. A. S. Bassi, Szymon Płotka, Wenxuan Li et al.",
+      "summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alig",
+      "published": "2026-12-24T18:23:35Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41372v1"
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex",
+      "published": "2026-12-24T18:21:59Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.41368v1"
+    },
+    {
+      "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+      "authors": "Gilhan Park, Tae-Young Kim, SuBeen Lee et al.",
+      "summary": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS",
+      "published": "2026-12-24T18:11:28Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41358v1"
+    },
+    {
+      "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+      "authors": "Dominik Hollidt, Christian Holz",
+      "summary": "Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding t",
+      "published": "2026-12-24T18:05:32Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.41351v1"
+    },
+    {
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "authors": "Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams et al.",
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for",
+      "published": "2026-12-24T18:00:43Z",
       "categories": [
         "cs.CL",
-        "cs.IR"
+        "cs.AI",
+        "cs.HC"
       ],
-      "link": "http://arxiv.org/abs/2612.29450v1"
+      "link": "http://arxiv.org/abs/2612.41344v1"
     },
     {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu et al.",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ",
-      "published": "2026-12-17T18:59:59Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29449v1"
-    },
-    {
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "authors": "Connor Dunlop, Pinar Yanardag",
-      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient v",
-      "published": "2026-12-17T18:59:58Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29448v1"
-    },
-    {
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.",
-      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
-      "published": "2026-12-17T18:59:58Z",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.29447v1"
-    },
-    {
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
-      "published": "2026-12-17T18:59:57Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.29444v1"
-    },
-    {
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse et al.",
-      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events",
-      "published": "2026-12-17T18:59:57Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29445v1"
-    },
-    {
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "authors": "Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar et al.",
-      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input",
-      "published": "2026-12-17T18:59:57Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29446v1"
-    },
-    {
-      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
-      "authors": "Jameel Hassan, Vishal M. Patel",
-      "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance var",
-      "published": "2026-12-17T18:59:51Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29443v1"
-    },
-    {
-      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-      "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang et al.",
-      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static",
-      "published": "2026-12-17T18:59:50Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29442v1"
-    },
-    {
-      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-      "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li et al.",
-      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, li",
-      "published": "2026-12-17T18:59:45Z",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "link": "http://arxiv.org/abs/2612.29441v1"
-    },
-    {
-      "title": "Joint Discrete Diffusion",
-      "authors": "Andreas Bjerregaard, Ole Winther",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
-      "published": "2026-12-17T18:59:35Z",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "authors": "Mingzhi Zhang, Weijian Luo, Tianyang Hu et al.",
+      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, t",
+      "published": "2026-12-24T17:59:09Z",
       "categories": [
         "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.29437v1"
-    },
-    {
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "authors": "Zehao Chen, Guojun Liu",
-      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
-      "published": "2026-12-17T18:59:19Z",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.29435v1"
-    },
-    {
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "authors": "Eliot Xing, Eric Heiden, Miles Macklin et al.",
-      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ",
-      "published": "2026-12-17T18:58:36Z",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.29429v1"
-    },
-    {
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li et al.",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho",
-      "published": "2026-12-17T18:58:00Z",
-      "categories": [
         "cs.AI"
       ],
-      "link": "http://arxiv.org/abs/2612.29424v1"
+      "link": "http://arxiv.org/abs/2612.41338v1"
     },
     {
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "authors": "Tommaso Galliena, Austin T. Wang, Angel X. Chang et al.",
-      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather",
-      "published": "2026-12-17T18:57:40Z",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang et al.",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepa",
+      "published": "2026-12-24T17:56:57Z",
       "categories": [
-        "cs.CV",
         "cs.AI",
-        "cs.CL"
+        "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.29421v1"
+      "link": "http://arxiv.org/abs/2612.41334v1"
     },
     {
-      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
-      "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan et al.",
-      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a",
-      "published": "2026-12-17T18:57:06Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.29418v1"
-    },
-    {
-      "title": "Executable annotations of SAE features",
-      "authors": "Aditya N. Singh",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na",
-      "published": "2026-12-17T18:56:59Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.29416v1"
-    },
-    {
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh et al.",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si",
-      "published": "2026-12-17T18:56:48Z",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang et al.",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of",
+      "published": "2026-12-24T17:55:10Z",
       "categories": [
         "cs.CL",
-        "cs.LG",
-        "cs.SD"
-      ],
-      "link": "http://arxiv.org/abs/2612.29415v1"
-    },
-    {
-      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
-      "authors": "Yiming Huang, Wojciech Zielonka, Siwei Zhang et al.",
-      "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or j",
-      "published": "2026-12-17T18:56:38Z",
-      "categories": [
+        "cs.AI",
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.29413v1"
+      "link": "http://arxiv.org/abs/2612.41332v1"
     },
     {
-      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-      "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan et al.",
-      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remain",
-      "published": "2026-12-17T18:56:28Z",
+      "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+      "authors": "Pietro Ferrazzi, Martina Calderaro, Pedro Gabriel Campana et al.",
+      "summary": "While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCR",
+      "published": "2026-12-24T17:48:26Z",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.29411v1"
+      "link": "http://arxiv.org/abs/2612.41323v1"
     }
   ]
 }
