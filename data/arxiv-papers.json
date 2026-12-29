@@ -1,219 +1,222 @@
 {
-  "timestamp": "2026-12-28T04:56:14.239795+00:00",
+  "timestamp": "2026-12-29T06:01:30.992026+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen et al.",
-      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that chan",
-      "published": "2026-12-24T18:59:57Z",
+      "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "authors": "Peining Zhang, Minghu Song, Jinbo Bi et al.",
+      "summary": "Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds, a",
+      "published": "2026-12-26T20:09:52Z",
       "categories": [
-        "cs.CV"
+        "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.41457v1"
+      "link": "http://arxiv.org/abs/2612.43015v1"
     },
     {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al.",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ",
-      "published": "2026-12-24T18:59:56Z",
+      "title": "Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "authors": "Muhammad Imran, Tayyab Rasheed, Carlos Gómez-Rodríguez et al.",
+      "summary": "Embedding indexes are shrunk by truncation and quantization, justified by small benchmark losses. We ask whether benchmarks hide damage to fine-grained meaning. We score minimal pairs for negation, ex",
+      "published": "2026-12-26T20:08:31Z",
       "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.41456v1"
-    },
-    {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag et al.",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
-      "published": "2026-12-24T18:59:54Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.41455v1"
-    },
-    {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "authors": "Ying Wu, Boxuan Dong, Heshuai Li et al.",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
-      "published": "2026-12-24T18:59:52Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.41454v1"
-    },
-    {
-      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
-      "authors": "You Qin, Bobo Li, Roger Zimmermann et al.",
-      "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generat",
-      "published": "2026-12-24T18:59:52Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.41453v1"
-    },
-    {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
-      "published": "2026-12-24T18:59:37Z",
-      "categories": [
+        "cs.IR",
         "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.41450v1"
+      "link": "http://arxiv.org/abs/2612.43014v1"
     },
     {
-      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
-      "authors": "George Z. Wei, Michael Fischer, Krishna Kumar Singh et al.",
-      "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We addres",
-      "published": "2026-12-24T18:59:34Z",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "authors": "Ido Faran, Nathan S. Netanyahu, Elena Roitberg et al.",
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model f",
+      "published": "2026-12-26T20:07:58Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.41449v1"
+      "link": "http://arxiv.org/abs/2612.43013v1"
     },
     {
-      "title": "Strongly Language-Centric Causal World Models",
-      "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ",
-      "published": "2026-12-24T18:59:21Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.41447v1"
-    },
-    {
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "authors": "Guian Fang, Dongyue Lu, Shengju Qian et al.",
-      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f",
-      "published": "2026-12-24T18:59:08Z",
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "authors": "Ziyang Mai, Yijun Li, Yifan Gong et al.",
+      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs sub",
+      "published": "2026-12-26T19:50:56Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.41443v1"
+      "link": "http://arxiv.org/abs/2612.43007v1"
     },
     {
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "authors": "Wei Cao, Hao Zhang, Jiapeng Tang et al.",
-      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m",
-      "published": "2026-12-24T18:58:34Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.41441v1"
-    },
-    {
-      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
-      "authors": "Jonguk Cheon, Jeonghwa Heo, Seokjin Park et al.",
-      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to th",
-      "published": "2026-12-24T18:58:21Z",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "link": "http://arxiv.org/abs/2612.41439v1"
-    },
-    {
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li et al.",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi",
-      "published": "2026-12-24T18:58:11Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.41437v1"
-    },
-    {
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "authors": "Guanlin Mo, Kangke Cheng, Hu Ding et al.",
-      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ",
-      "published": "2026-12-24T18:57:07Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.41435v1"
-    },
-    {
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
-      "published": "2026-12-24T18:56:31Z",
+      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+      "authors": "Mufan Qiu, Sharmi Banerjee, Athanasios Nikolakopoulos et al.",
+      "summary": "Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 ",
+      "published": "2026-12-26T19:44:07Z",
       "categories": [
         "cs.LG",
-        "cs.AI",
-        "cs.CL"
+        "q-bio.BM"
       ],
-      "link": "http://arxiv.org/abs/2612.41432v1"
+      "link": "http://arxiv.org/abs/2612.43002v1"
     },
     {
-      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-      "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao et al.",
-      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha",
-      "published": "2026-12-24T18:55:20Z",
+      "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+      "authors": "Shesadree Priyadarshani, Jessica Sena, Parisa Rashidi et al.",
+      "summary": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-v",
+      "published": "2026-12-26T19:22:59Z",
       "categories": [
+        "cs.LG",
         "cs.CL"
       ],
-      "link": "http://arxiv.org/abs/2612.41429v1"
+      "link": "http://arxiv.org/abs/2612.42997v1"
     },
     {
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi et al.",
-      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ",
-      "published": "2026-12-24T18:55:17Z",
+      "title": "Query Limits for Cost Reduction at Fixed Quality",
+      "authors": "Honghui Du, Xin Li, Zhiguang Liu et al.",
+      "summary": "We determine how many queries to a black-box policy are needed to lower its cost at fixed quality. Language model routers and cloud schedulers choose actions at changing prices, and the same quality w",
+      "published": "2026-12-26T19:10:59Z",
+      "categories": [
+        "cs.LG",
+        "cs.DS",
+        "cs.GT",
+        "stat.ML"
+      ],
+      "link": "http://arxiv.org/abs/2612.42993v1"
+    },
+    {
+      "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
+      "authors": "Faisal Ahmed",
+      "summary": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnosti",
+      "published": "2026-12-26T19:06:21Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.42992v1"
+    },
+    {
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "authors": "Hejian Sang, Yuanda Xu, Zhengze Zhou et al.",
+      "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 mat",
+      "published": "2026-12-26T18:55:42Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.42984v1"
+    },
+    {
+      "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+      "authors": "Kaizhen Tan, Xin Xu, Siru Tao et al.",
+      "summary": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the o",
+      "published": "2026-12-26T18:54:06Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.42983v1"
+    },
+    {
+      "title": "Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations",
+      "authors": "Yasaman Haghbin, Sina Rashidi, Ali Zolnour et al.",
+      "summary": "Alzheimer's disease and related dementia (ADRD) remain largely undiagnosed, as early cognitive symptoms are rarely captured by structured clinical data. Natural speech offers a sensitive, non-invasive",
+      "published": "2026-12-26T18:47:35Z",
       "categories": [
         "cs.AI",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.41428v1"
+      "link": "http://arxiv.org/abs/2612.42978v1"
     },
     {
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz et al.",
-      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty",
-      "published": "2026-12-24T18:54:27Z",
+      "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+      "authors": "Xiao Song, Ruiying Chen, Haonan Qin et al.",
+      "summary": "Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuali",
+      "published": "2026-12-26T18:27:53Z",
       "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.DL"
+        "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.41423v1"
+      "link": "http://arxiv.org/abs/2612.42974v1"
     },
     {
-      "title": "Learning to Trade Efficiently with Financial World Models",
-      "authors": "Humzah Merchant, Bradford Levy, Randall Balestriero et al.",
-      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into pred",
-      "published": "2026-12-24T18:52:48Z",
+      "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+      "authors": "Xin Xu, Ke Cheng, Yangru Huang et al.",
+      "summary": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identitie",
+      "published": "2026-12-26T17:53:42Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.42961v1"
+    },
+    {
+      "title": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
+      "authors": "Chenzhi Ma, Majid Bavandpour, Negar Elhami-Khorasani et al.",
+      "summary": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigatio",
+      "published": "2026-12-26T17:53:23Z",
       "categories": [
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.41421v1"
+      "link": "http://arxiv.org/abs/2612.42960v1"
     },
     {
-      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
-      "authors": "Filippo de Feo",
-      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimens",
-      "published": "2026-12-24T18:52:35Z",
+      "title": "Finding Stationary Points in Fixed Dimension: The Optimality of Gradient Descent and the Power of Randomization",
+      "authors": "Weiming Ou, Andrea Paudice, Xiao Wang et al.",
+      "summary": "In which fixed dimensions is gradient descent optimal for finding an $\\eps$-stationary point of a smooth nonconvex function on $\\mathbb R^d$? We show that the optimal randomized query exponent first r",
+      "published": "2026-12-26T17:50:45Z",
       "categories": [
         "math.OC",
-        "cs.LG",
-        "math.PR"
+        "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.41420v1"
+      "link": "http://arxiv.org/abs/2612.42959v1"
     },
     {
-      "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
-      "authors": "Tafheem Ul Islam Malik, Iram Naseer, Tajamul Ashraf et al.",
-      "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-",
-      "published": "2026-12-24T18:50:09Z",
+      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+      "authors": "Jon Saad-Falcon, Avanika Narayan, Catherine Deng et al.",
+      "summary": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spa",
+      "published": "2026-12-26T17:47:36Z",
+      "categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.42955v1"
+    },
+    {
+      "title": "OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation",
+      "authors": "Shizheng Zhou, Zixun Gao, Qingyin Wang et al.",
+      "summary": "Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitter",
+      "published": "2026-12-26T17:42:18Z",
       "categories": [
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.41416v1"
+      "link": "http://arxiv.org/abs/2612.42952v1"
+    },
+    {
+      "title": "Patterns Persist, Expressions Change: Long-Horizon Time-Series Forecasting via Temporal Pattern Deformation",
+      "authors": "Hao Liu, Lirui Deng, Chun Yang et al.",
+      "summary": "Long-horizon forecasting implicitly relies on temporal patterns observed in history remaining informative beyond the observed window. Under structured non-stationarity, recurring patterns may remain i",
+      "published": "2026-12-26T17:37:24Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.42950v1"
+    },
+    {
+      "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
+      "authors": "Bryan Pan, Yufeng Xin",
+      "summary": "Belief propagation with ordered-statistics decoding (BP+OSD) is a strong finite-length decoder for quantum low-density parity-check (qLDPC) codes. Higher-order OSD can improve decoding performance but",
+      "published": "2026-12-26T17:37:00Z",
+      "categories": [
+        "cs.IT",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.42949v1"
+    },
+    {
+      "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+      "authors": "Sunny Raj, Sumit Kumar Jha",
+      "summary": "Vision-language-action (VLA) models can perform many manipulation tasks from text prompts, but they need large demonstration datasets and fine-tuning for each robot and setting. They are often brittle",
+      "published": "2026-12-26T17:27:25Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.42946v1"
     }
   ]
 }
