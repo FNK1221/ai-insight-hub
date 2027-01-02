@@ -1,228 +1,227 @@
 {
-  "timestamp": "2027-01-01T05:32:45.313555+00:00",
+  "timestamp": "2027-01-02T04:58:17.945388+00:00",
   "count": 20,
   "papers": [
     {
-      "title": "Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation",
-      "authors": "Yueyang Liu",
-      "summary": "In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noi",
-      "published": "2026-12-31T17:28:24Z",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "authors": "Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo et al.",
+      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomp",
+      "published": "2026-12-31T18:59:55Z",
       "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "link": "http://arxiv.org/abs/2612.50958v1"
-    },
-    {
-      "title": "The Sample Complexity of Private PAC Learning",
-      "authors": "Prathamesh Dharangutte, Amartya Sanyal",
-      "summary": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open q",
-      "published": "2026-12-31T17:24:42Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.50950v1"
-    },
-    {
-      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
-      "authors": "Dingjie Song, Yaoyao Qian, Lichao Sun et al.",
-      "summary": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses",
-      "published": "2026-12-31T17:19:14Z",
-      "categories": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "link": "http://arxiv.org/abs/2612.50941v1"
-    },
-    {
-      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
-      "authors": "Yintao Tai, Weixian Waylon Li, Antonio Vergari et al.",
-      "summary": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For",
-      "published": "2026-12-31T17:18:35Z",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.50938v1"
-    },
-    {
-      "title": "Reversed Action Effects in Driving World Models",
-      "authors": "Jewel Benny",
-      "summary": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with t",
-      "published": "2026-12-31T17:18:31Z",
-      "categories": [
-        "cs.LG",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "link": "http://arxiv.org/abs/2612.50937v1"
-    },
-    {
-      "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
-      "authors": "Yuyang Zhang, Siming Zhang, Li Wei Wang et al.",
-      "summary": "When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singu",
-      "published": "2026-12-31T17:15:38Z",
-      "categories": [
-        "stat.ML",
-        "cs.CL",
-        "cs.LG",
-        "math.ST",
-        "stat.ME"
-      ],
-      "link": "http://arxiv.org/abs/2612.50934v1"
-    },
-    {
-      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
-      "authors": "Thi Thu Hang Nguyen, Chien Trinh Nguyen, Khac-Tuan Nguyen et al.",
-      "summary": "Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history.",
-      "published": "2026-12-31T17:13:47Z",
-      "categories": [
-        "cs.CR",
-        "cs.LG",
-        "eess.SY"
-      ],
-      "link": "http://arxiv.org/abs/2612.50930v1"
-    },
-    {
-      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
-      "authors": "Haitian Zhong, Ziyang Xu",
-      "summary": "How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four sh",
-      "published": "2026-12-31T17:11:41Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.50924v1"
-    },
-    {
-      "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
-      "authors": "Gaia Shen, Lihu Chen, Joe Stacey et al.",
-      "summary": "Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are",
-      "published": "2026-12-31T17:11:31Z",
-      "categories": [
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.50922v1"
-    },
-    {
-      "title": "Conic Programming for Transformer Certification",
-      "authors": "Masoud Ataei",
-      "summary": "A transformer is certified when a quantity read from its output is provably bounded over all admissible perturbations of its inputs. Existing verifiers for transformers propagate bounds operation by o",
-      "published": "2026-12-31T17:09:26Z",
-      "categories": [
-        "math.OC",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.50919v1"
-    },
-    {
-      "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
-      "authors": "Jun Zhang",
-      "summary": "An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task. W",
-      "published": "2026-12-31T17:07:14Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.50914v1"
-    },
-    {
-      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
-      "authors": "Gaole He, Yifan Zhang, Tianle Ren et al.",
-      "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible action",
-      "published": "2026-12-31T17:06:29Z",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.50913v1"
-    },
-    {
-      "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
-      "authors": "Xingyi Li, MarkX Qian, Yiran Wang et al.",
-      "summary": "An increasing number of large language models (LLMs) have achieved high accuracy on existing logical reasoning benchmarks, demonstrating impressive performance. However, producing the correct answer d",
-      "published": "2026-12-31T17:05:00Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.50908v1"
-    },
-    {
-      "title": "Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors",
-      "authors": "Marius Dragic, Alexandre Rio, Ruben Ifrah et al.",
-      "summary": "When a disruption hits a factory, the schedule must be repaired within seconds, and the new schedule must respect every plant rule, not only the classical job-shop constraints. We introduce RepairBenc",
-      "published": "2026-12-31T17:03:12Z",
-      "categories": [
-        "cs.AI",
-        "math.OC"
-      ],
-      "link": "http://arxiv.org/abs/2612.50905v1"
-    },
-    {
-      "title": "RAGossip: Inferring Document Membership in RAG through Target Fact Recovery",
-      "authors": "Zixuan Zhang, Jinxin Zuo, Yueming Lu et al.",
-      "summary": "A retrieval-augmented generation (RAG) service can reveal which documents an organization has indexed. Even when these documents are publicly available, their inclusion may expose undisclosed research",
-      "published": "2026-12-31T17:01:10Z",
-      "categories": [
-        "cs.CR",
-        "cs.CL"
-      ],
-      "link": "http://arxiv.org/abs/2612.50902v1"
-    },
-    {
-      "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
-      "authors": "Shm Garanganao Almeda, Tiffany Wang, Nicholas Jennings et al.",
-      "summary": "Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interac",
-      "published": "2026-12-31T16:58:00Z",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.50896v1"
-    },
-    {
-      "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
-      "authors": "Qiang Ma, Zhiyuan Wang, Ziyuan Qin et al.",
-      "summary": "As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas",
-      "published": "2026-12-31T16:57:48Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "link": "http://arxiv.org/abs/2612.50894v1"
-    },
-    {
-      "title": "Neighborhood Growth and the Sample Complexity of Differentially Private Learning",
-      "authors": "Haorui Yu, Boru Deng, Xingyu Liu et al.",
-      "summary": "We characterize the cost of private learning by counting neighbors of realizable samples. Let $k_*$ be the supremum of the positive integers $k$ for which some finite nonempty set $S$ of such samples ",
-      "published": "2026-12-31T16:56:29Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "link": "http://arxiv.org/abs/2612.50893v1"
-    },
-    {
-      "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
-      "authors": "Luca Oriolo, Davide Possenti, Stefano Arrigoni et al.",
-      "summary": "4D imaging radar is robust to fog, rain, snow and darkness, but its point clouds are sparse and noisy, so that odometry must draw on a long temporal context; an inertial measurement unit (IMU) complem",
-      "published": "2026-12-31T16:55:54Z",
-      "categories": [
-        "cs.RO",
         "cs.CV"
       ],
-      "link": "http://arxiv.org/abs/2612.50892v1"
+      "link": "http://arxiv.org/abs/2612.51199v1"
     },
     {
-      "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
-      "authors": "Dang Huynh, Minh Khau, Thanh Le et al.",
-      "summary": "Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timest",
-      "published": "2026-12-31T16:55:19Z",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "authors": "Jiahua Dong, Shuai Tang, Yu-Xiong Wang et al.",
+      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what ha",
+      "published": "2026-12-31T18:59:43Z",
       "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.51197v1"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet",
+      "published": "2026-12-31T18:57:20Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.51184v1"
+    },
+    {
+      "title": "Clio: Long Video Generation with Memory Caching",
+      "authors": "Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al.",
+      "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scal",
+      "published": "2026-12-31T18:56:41Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.51179v1"
+    },
+    {
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "authors": "Zibing Wang, Mojtaba Safari, Shansong Wang et al.",
+      "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gauss",
+      "published": "2026-12-31T18:55:33Z",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "link": "http://arxiv.org/abs/2612.51173v1"
+    },
+    {
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "authors": "Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing et al.",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic",
+      "published": "2026-12-31T18:53:58Z",
+      "categories": [
+        "stat.ML",
+        "cs.CE",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.51164v1"
+    },
+    {
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "authors": "Shouvik Sur, Sayan Mitra, Chandan Setty et al.",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-b",
+      "published": "2026-12-31T18:50:58Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cs.LG",
+        "physics.comp-ph",
+        "quant-ph"
+      ],
+      "link": "http://arxiv.org/abs/2612.51148v1"
+    },
+    {
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "authors": "Jiahao Ge, Hanyou Zheng, Runsong Zhu et al.",
+      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-A",
+      "published": "2026-12-31T18:49:35Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "link": "http://arxiv.org/abs/2612.51139v1"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "authors": "Oliver Zahn",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs",
+      "published": "2026-12-31T18:45:25Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.51130v1"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens et al.",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ",
+      "published": "2026-12-31T18:42:34Z",
+      "categories": [
+        "cs.CV",
         "cs.AI",
         "cs.LG"
       ],
-      "link": "http://arxiv.org/abs/2612.50890v1"
+      "link": "http://arxiv.org/abs/2612.51122v1"
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu et al.",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same",
+      "published": "2026-12-31T18:41:19Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.51117v1"
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "authors": "Zikun Wan, Pengcheng Qiu, Jiaen You et al.",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for t",
+      "published": "2026-12-31T18:39:54Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.51114v1"
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "authors": "Ziyang Xu, Haitian Zhong, Hao Zhou et al.",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with b",
+      "published": "2026-12-31T18:39:34Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.51113v1"
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "authors": "Oliver Zahn",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to ",
+      "published": "2026-12-31T18:36:50Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.51103v1"
+    },
+    {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "authors": "Shivesh Rane",
+      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expec",
+      "published": "2026-12-31T18:32:32Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "link": "http://arxiv.org/abs/2612.51096v1"
+    },
+    {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "authors": "Qingxiang Zhu, Junjie Lu, Chuheng Zhang et al.",
+      "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observ",
+      "published": "2026-12-31T18:32:10Z",
+      "categories": [
+        "cs.RO",
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.51095v1"
+    },
+    {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "authors": "Haozheng Du, Emily Lu, Hangfeng He et al.",
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organizat",
+      "published": "2026-12-31T18:31:18Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.51092v1"
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "authors": "Zhenyu Wang, Shahriar Nirjon",
+      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and re",
+      "published": "2026-12-31T18:28:11Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "http://arxiv.org/abs/2612.51084v1"
+    },
+    {
+      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+      "authors": "Rezvan Joshaghani, Steven Cutchin",
+      "summary": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images",
+      "published": "2026-12-31T18:27:18Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "link": "http://arxiv.org/abs/2612.51081v1"
+    },
+    {
+      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+      "authors": "Y. Santhosh Ashish, Ireddi Rakshitha, Yashwanth Devavarapu et al.",
+      "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing ope",
+      "published": "2026-12-31T18:25:58Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "link": "http://arxiv.org/abs/2612.51079v1"
     }
   ]
 }
